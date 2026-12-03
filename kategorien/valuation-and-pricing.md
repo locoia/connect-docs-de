@@ -12,7 +12,7 @@ description: Preis- und Bewertungsanalysen
 
 Links auf die Dokumentations-Partnerseiten:
 
-* [PriceHubble](../partner-and-apps/pricehubble.md)
+* [PriceHubble](/broken/pages/OPg0OiLuX6nSJS9wvdhn)
 * [QUIS](../partner-and-apps/quis.md)
 
 [Hier alle Partner im Marketplace](https://marketplace.aareon.com/de/category/valuation-and-pricing)

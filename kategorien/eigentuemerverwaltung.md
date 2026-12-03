@@ -17,7 +17,7 @@ Unsere Partner bieten effiziente Lösungen für die Eigentümerverwaltung, um ei
 Links auf die Dokumentations-Partnerseiten:
 
 * [casavi](../partner-and-apps/casavi.md)
-* [etg24](../partner-and-apps/etg24.md)
+* [etg24](/broken/pages/IOLqdnk0R2rFkA2dN1wI)
 * [facilioo](../partner-and-apps/facilioo.md)
 * [iDWELL](../partner-and-apps/idwell.md)
 
