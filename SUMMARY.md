@@ -30,6 +30,7 @@
     * [Gebäude Energie](use-cases/brm/gebaude-energie.md)
   * [Protocols](use-cases/protocols.md)
 * [Verfügbare Integrationen](verfugbare-integrationen.md)
+* [Keycloak Aktivierung](keycloak-aktivierung.md)
 * [Partner & Apps](partner-and-apps/README.md)
   * [365.immo](partner-and-apps/365.immo.md)
   * [AktivBo Analytics](partner-and-apps/aktivbo-analytics.md)
