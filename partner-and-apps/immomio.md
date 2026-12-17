@@ -152,9 +152,13 @@ Mieter in Immomio anlegen zum prüfen:
 
 * [Allgemeine Informationen Aktivitäten und Schadensmeldungen](../use-cases/crm/tickets.md)
 * In Immomio erstellte **Anliegen** werden immer als Aktivität ins ERP übertragen.
-* In Immomio erstellte **Schäden** erzeugen immer eine Aktivität und optional zusätzlich eine Schadensmeldung, die mit der Aktivität verknüpft ist. Empfehlung: Aktivitätstyp „Schadensmeldung Immomio" im ERP anlegen.
-* **Anhänge** eines Anliegens aus Immomio können ebenfalls übertragen werden. Dafür müssen Sie in Yuneo ein Archiv mit den Aktivitäten verknüpfen. Wir empfehlen, ein Archiv „Immomio Anhänge" anzulegen.
+* In Immomio erstellte **Schäden** erzeugen immer eine Aktivität und optional zusätzlich eine Schadensmeldung, die mit der Aktivität verknüpft ist. Empfehlung: Aktivitätstyp „Schadensmeldung Immomio" im ERP anlegen. Der Name frei wählbar und bestehende Typen können auch genutzt werden.
+* **Anhänge** eines Anliegens aus Immomio können ebenfalls übertragen werden. Dafür müssen Sie in Yuneo ein Archiv mit den Aktivitäten verknüpfen. Der Name ist frei wählbar, zum Beispiel „Immomio Anhänge".&#x20;
 * **Rückmeldungen aus dem ERP:** Wird eine Aktivität im ERP bearbeitet (Statusänderung oder Kommentar), erscheint dies spätestens nach 15 Minuten in Immomio.
+
+**Schadenskatalog**
+
+Bei einem Schaden wählen Mitglieder und Mieter die Schadensart aus einem Schadenskatalog aus. Das ist ein Standardkatalog für alle Kunden, er lässt sich nicht über Yuneo anpassen. Verzweigte Folgefragen, also je nach Antwort unterschiedliche weitere Fragen, sind mit Standard-Aktivitätstypen nicht möglich.
 
 **Synchronisation**
 
@@ -169,7 +173,7 @@ Mieter in Immomio anlegen zum prüfen:
 
 Anhänge zu Schäden und Anliegen werden im ERP in einem Archiv abgelegt und anschließend mit dem zugehörigen Mietvertrag oder Mitglied verknüpft. Gehen Sie dazu im Bereich **Archive** wie folgt vor:
 
-1. Erstellen Sie jeweils ein Archiv: „MV Mieterapp" und „MI Mieterapp".
+1. Erstellen Sie jeweils ein Archiv: „MV Mieterapp" und „MI Mieterapp". Der Name ist frei wählbar und dies sind nur Beispiele.
 2. Belegen Sie das Stammdatum mit „Mietvertrag" bzw. „Mitglied" vor.\
    ![](<../.gitbook/assets/image (77).png>)
 3. Legen Sie den Hauptindex „Mietvertrags-Nr." bzw. „Mitglieds-Nr." fest.\
@@ -209,7 +213,7 @@ Dabei gilt:
 
 **3. Welche Merkmale sollen nicht abgefragt werden?**
 
-Standardmäßig werden alle Merkmale eines Aktivitätstyps nach Immomio übertragen. Beim Anlegen einer Aktivität werden sie beim Mitglied oder Mieter abgefragt.
+Standardmäßig werden alle Merkmale eines Aktivitätstyps nach Immomio übertragen. Beim Anlegen einer Aktivität werden sie beim Mitglied oder Mieter abgefragt. Das gilt nur für Anliegen. Bei Schadensmeldungen werden keine Merkmale abgefragt, sondern nur der Schadenskatalog.
 
 Bitte nennen Sie uns alle Merkmale, die **nicht** abgefragt werden sollen. Das sind typischerweise interne Felder, zum Beispiel:
 
